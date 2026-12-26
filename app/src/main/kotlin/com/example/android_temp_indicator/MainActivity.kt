@@ -156,8 +156,8 @@ class MainActivity : ComponentActivity() {
             isMonitoring = true
             Toast.makeText(
                 this,
-                "Monitoring active! Temperature is now visible in the status bar.",
-                Toast.LENGTH_SHORT
+                "Monitoring started! Please wait ~5 seconds for the info to appear in notifications.",
+                Toast.LENGTH_LONG
             ).show()
         } catch (e: Exception) {
             Toast.makeText(this, "Failed to start service: ${e.localizedMessage}", Toast.LENGTH_SHORT).show()
