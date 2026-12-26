@@ -46,6 +46,8 @@ You can download and install the application directly onto your Android device w
 ```
 
 > **Note on Status Bar Placement**: The temperature indicator appears directly beside the clock in the Android status bar notification icon area using a dynamic monochrome `smallIcon`. This leverages Android's native `ForegroundService` and `NotificationManager` for lightweight, battery-efficient operation without requiring intrusive floating overlay (`SYSTEM_ALERT_WINDOW`) permissions.
+>
+> **Note on Initial Activation (~5s Delay)**: When enabling monitoring, please wait around **5 seconds** for the foreground service notification and status bar temperature indicator to appear (due to Android 12+ foreground service notification deferral behavior and initial sensor broadcast sync).
 
 ```text
 ┌───────────────────────────────────────────────┐
